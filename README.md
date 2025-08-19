@@ -1,17 +1,17 @@
 
-🟡 Pacman Game
+🟡 Pacman Game:
 This is a simplified version of the classical Pacman game, implemented in JavaScript.
 There are four ghosts and one pacman. The pacman has 3 lives, i.e., they can collide with the ghosts for 3 times. 
 The player win the game by eating up all the foods. 
 
-🎮 Game Rules
+🎮 Game Rules:
 You control Pacman and must eat all the foods on the map.
 There are 4 ghosts chasing Pacman.
 Pacman has 3 lives — colliding with a ghost costs one life.
 The player wins by eating all the food.
 The game ends when Pacman loses all 3 lives.
 
-✨ Features
+✨ Features:
 Classic Pacman maze design.
 Life system with a visible counter.
 Score tracking.
